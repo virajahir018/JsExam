@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Task Manager</h1>
+
+  <div class="form">
+    <input type="text" id="title" placeholder="Task Title">
+    <input type="text" id="desc" placeholder="Description">
+    <input type="date" id="date">
+
+    <select id="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div class="controls">
+    <select id="filter" onchange="filterTasks()">
+      <option value="all">All Tasks</option>
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <input type="text" id="search" placeholder="Search" onkeyup="searchTasks()">
+  </div>
+
+  <div id="taskList" class="task-list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
